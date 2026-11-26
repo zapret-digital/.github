@@ -1,4 +1,4 @@
-<img src="./banner.png" alt="zapret.digital: делаем ИИ-агентов и инструменты для них" width="100%">
+<img src="./banner.png" alt="zapret.digital: автономный интеллект для каждого" width="100%">
 
 ### Продукт
 
